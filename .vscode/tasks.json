@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build NetworkMonitor",
+      "type": "shell",
+      "command": "/usr/bin/clang++",
+      "args": [
+        "-std=c++17",
+        "-I${workspaceFolder}/engine/include",
+        "${workspaceFolder}/engine/src/main.cpp",
+        "${workspaceFolder}/engine/src/telemetry.cpp",
+        "-o",
+        "${workspaceFolder}/engine/build/networkmonitor"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

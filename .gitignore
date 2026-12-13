@@ -1,0 +1,22 @@
+# C++ build artifacts
+build/
+*.o
+*.exe
+*.out
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# JavaScript dependencies
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS files
+.DS_Store
